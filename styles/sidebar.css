@@ -1,0 +1,135 @@
+.sidebar{
+    background-color:white;
+    position:fixed;
+    left:0;
+    bottom:0;
+    top:60px;
+   
+    width:72px;
+    
+}
+.home-icon{
+    height:25px;
+   
+    margin-top:10px;
+   
+  }
+  .explore-icon{
+    height:25px;
+    
+     margin-top:10px;
+  }  
+  .subscriptions-icon{
+    height:25px;
+    
+     margin-top:10px;
+  }  
+  .originals-icon{
+    height:25px;
+    
+     margin-top:10px;
+  }
+  .youtube-music-icon{
+    height:25px;
+    
+     margin-top:10px;
+  }
+  .library-icon{
+    height:25px;
+   
+     margin-top:10px;
+    }
+  .home{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:109px;
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+    
+     } 
+     
+     
+     .home:hover{
+        background-color:lightgrey;
+        transition:background-color 0.7s;
+     } 
+     .explore{
+         display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:109px;
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+     }
+     .explore:hover{
+    background-color:lightgrey;
+    transition:background-color 0.7s;
+     }
+     .subscriptions{
+         display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+      height:109px;  
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+     }
+     .subscriptions:hover{
+
+        background-color:lightgrey;
+        transition:background-color 0.7s;
+     }
+     .originals{
+         display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:109px; 
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+     }
+     .originals:hover{
+     background-color:lightgrey;
+     transition:background-color 0.7s;
+     }
+     .youtube-music{
+         display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+   height:109px; 
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+     }
+     .youtube-music:hover{
+       background-color:lightgrey;
+       transition:background-color 0.7s;
+     }
+     .library{
+         display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+       height:109px;
+    margin-bottom:1px;
+    cursor:pointer;
+    font-family:roboto,arial;
+    font-size:11px;
+     }
+     .library:hover{
+        background-color:lightgrey;
+        transition:background-color 0.7s;
+     }
